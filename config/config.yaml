@@ -1,0 +1,21 @@
+bronze_root: "/mnt/bronze"
+silver_root: "/mnt/silver"
+gold_root: "/mnt/gold"
+
+tables:
+  bronze:
+    - bronze_ratings
+    - bronze_movies
+  silver:
+    - silver_ratings
+    - silver_movies
+    - silver_users
+  gold:
+    - gold_fact_ratings
+    - gold_dim_movies
+    - gold_dim_users
+
+dq:
+  dq_metrics_table: "dq_metrics"
+  retries: 3
+  sla_hour: 9
